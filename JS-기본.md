@@ -21,6 +21,11 @@ const myFnc = ()=>{ ... }
 ![image](https://user-images.githubusercontent.com/78198709/217738077-a4cc7e3c-f43f-4ef5-8180-cac8637584f1.png)
 ``` 
 import person from'./person.js'
-- 변수와 함수를 저장한 파일도 있다.
+import prs from './person.js'
+```
+- 변수와 함수를 저장한 파일도 있다. 파일에서 정확하게 가리키기 위해 export에서 이름으로 불러온다.(default로 정의하지 않았기 때문) 이름 변경은 as '변경할이름'으로 변경할 수 있다.
 ![image](https://user-images.githubusercontent.com/78198709/217738186-bf9771a3-4978-4fb0-8899-f2511d272c9a.png)
-- 
+```
+import { baseData } from './utility.js'
+import { clean } from './utility.js'
+```
